@@ -15,11 +15,10 @@ function useFadeIn() {
 }
 
 const roles = [
-  { company: 'Nexora', role: 'CPO, Co-founder', years: '2019–Now', link: '#' },
-  { company: 'Vaultik', role: 'Product Manager', years: '2021–2022', link: '#' },
-  { company: 'Cleverpy', role: 'UX & Design Lead', years: '2017–2021', link: '#' },
-  { company: 'DesignLab', role: 'Senior Product Designer', years: '2013–2017', link: '#' },
-  { company: 'Pixelwave', role: 'Product Designer', years: '2011–2013', link: '#' },
+  { company: 'Parafox Technologies', role: 'Full Stack Developer', years: 'Aug 2024–Present', link: '#' },
+  { company: 'Sysfore Technologies', role: 'Assoc. Software Engineer Intern', years: 'Jan 2024–Jul 2024', link: '#' },
+  { company: 'Computer Valley IT Solutions', role: 'Software Developer Intern', years: 'Feb 2023–Dec 2023', link: '#' },
+  { company: 'SDC, Kristu Jayanti College', role: 'Software Developer Intern', years: 'Aug 2023–Nov 2023', link: '#' },
 ];
 
 export default function Experience() {
@@ -28,11 +27,11 @@ export default function Experience() {
     <section id="experience" className={`section section--experience fade-section${visible ? ' visible' : ''}`} ref={ref}>
       <div className="section__header">
         <span className="section__label">EXPERIENCE</span>
-        <span className="section__label">Selected roles</span>
+        <span className="section__label">Work history</span>
       </div>
       <div className="section__body two-col">
         <div className="col-left">
-          <p>I think like a product person, work like a designer. <strong>15+ years shipping digital products</strong>, from ideas to roadmaps, as a hands-on UX lead and as Founder and CPO. <strong>My sweet spot: turning fuzzy problems into clear plans</strong> and experiences people actually enjoy.</p>
+          <p>I build end-to-end, from backend systems to pixel-perfect frontends. <strong>2+ years shipping production-critical services</strong> across enterprise and compliance domains. <strong>My sweet spot: architecting scalable solutions</strong> that achieve 99%+ uptime and cut manual effort by 60%+.</p>
         </div>
         <div className="col-right">
           <table className="data-table">

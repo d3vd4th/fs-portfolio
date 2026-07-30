@@ -30,13 +30,13 @@ export default function Chat() {
     <section id="chat" className={`section section--chat fade-section${visible ? ' visible' : ''}`} ref={ref}>
       <div className="chat-container">
         <h2 className="chat__heading">Pick my brain!</h2>
-        <p className="chat__subtext">Ask anything about product, design, or vibe coding. You'll get an instant answer based on my notes, talks, and real work.</p>
+        <p className="chat__subtext">Ask anything about full-stack development, system design, or cloud architecture. You'll get an instant answer based on my experience and real work.</p>
         <form className="chat__form" onSubmit={handleSubmit}>
           <div className="chat__input-wrap">
             <input
               type="text"
               className="chat__input"
-              placeholder="Ask me about product strategy, UX, AI workflows..."
+              placeholder="Ask me about React, Python, AWS, system design..."
               maxLength={500}
               value={value}
               onChange={(e) => setValue(e.target.value)}

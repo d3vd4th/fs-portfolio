@@ -14,14 +14,12 @@ function useFadeIn() {
   return [ref, visible];
 }
 
-const talks = [
-  { venue: 'YouTube Live (Product Makers)', title: 'The new role of the product designer', link: '#' },
-  { venue: 'LinkedIn Live (Interactius)', title: 'I monetized an experiment with Lovable', link: '#' },
-  { venue: 'Panel (La Product Conf)', title: 'The art of strategic monetization', link: '#' },
-  { venue: 'Talk (Lanzadera, ISDI, Tramontana)', title: 'Entrepreneurship from the product perspective', link: null },
-  { venue: 'Interview', title: 'From UX Designer to Entrepreneur', link: '#' },
-  { venue: 'Startup advisor', title: 'Tetuan Valley Startup School', link: '#' },
-  { venue: 'Visiting Lecturer (Design & UX)', title: "Master's programs", link: null },
+const entries = [
+  { type: 'Education', title: 'Master of Computer Applications (MCA) — Kristu Jayanti University, Bangalore', detail: '2022–2024 · Distinction — 86%', link: null },
+  { type: 'Education', title: 'Bachelor of Computer Applications (BCA) — KGI, Bangalore North University', detail: '2019–2022 · First Class — 85%', link: null },
+  { type: 'Certification', title: 'AWS Solutions Architecture', detail: 'AWS Academy Graduate', link: null },
+  { type: 'Certification', title: 'AWS Academy Cloud Architecting', detail: 'AWS Academy Graduate', link: null },
+  { type: 'Certification', title: 'NodeJS: The Complete Guide (MVC, REST APIs)', detail: 'Udemy, 2023', link: null },
 ];
 
 export default function Talks() {
@@ -29,18 +27,18 @@ export default function Talks() {
   return (
     <section id="talks" className={`section section--talks fade-section${visible ? ' visible' : ''}`} ref={ref}>
       <div className="section__header">
-        <span className="section__label">TALKS, INTERVIEWS & ARTICLES</span>
-        <span className="section__label">Featured</span>
+        <span className="section__label">EDUCATION & CERTIFICATIONS</span>
+        <span className="section__label">Credentials</span>
       </div>
       <div className="section__body">
         <table className="data-table data-table--full">
           <tbody>
-            {talks.map((t, i) => (
+            {entries.map((t, i) => (
               <tr key={i}>
-                <td className="data-table__name">{t.venue}</td>
+                <td className="data-table__name">{t.type}</td>
                 <td className="data-table__role">{t.title}</td>
                 <td className="data-table__visit">
-                  {t.link && <a href={t.link}>Visit <span className="link-arrow">↗</span></a>}
+                  {t.detail && <span style={{ color: '#999', fontSize: '13px' }}>{t.detail}</span>}
                 </td>
               </tr>
             ))}

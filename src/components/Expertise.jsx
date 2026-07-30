@@ -16,50 +16,47 @@ function useFadeIn() {
 
 const cards = [
   {
-    id: 'product-innovation',
-    title: 'Product Innovation',
-    desc: 'I turn fuzzy inputs into clear product direction, smart experiments, and shippable increments.',
+    id: 'fullstack-dev',
+    title: 'Full Stack Development',
+    desc: 'Building scalable apps with React, Angular, Node.js, Python/Flask/FastAPI, and cloud infrastructure.',
     icon: (
       <svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="#111" strokeWidth="1.2">
-        <polygon points="20,2 38,20 20,38 2,20" />
-        <circle cx="20" cy="20" r="6" />
+        <rect x="4" y="6" width="32" height="22" rx="2" />
+        <line x1="14" y1="32" x2="26" y2="32" />
+        <line x1="20" y1="28" x2="20" y2="32" />
       </svg>
     ),
   },
   {
-    id: 'product-design',
-    title: 'Product Design',
-    desc: 'I craft simple flows and crisp UI, balancing usability, accessibility, and visual polish.',
+    id: 'cloud-devops',
+    title: 'Cloud & DevOps',
+    desc: 'AWS infrastructure, Docker containerisation, CI/CD pipelines, and production monitoring with CloudWatch.',
     icon: (
       <svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="#111" strokeWidth="1.2">
-        <line x1="20" y1="4" x2="20" y2="36" />
-        <line x1="4" y1="20" x2="36" y2="20" />
-        <line x1="8" y1="8" x2="32" y2="32" />
-        <line x1="32" y1="8" x2="8" y2="32" />
+        <path d="M10 28c-4 0-6-3-6-6s2-6 6-6c0-5 4-9 9-9 4 0 7 2 8 6 4 0 8 3 8 7s-3 7-7 7H10z" />
       </svg>
     ),
   },
   {
-    id: 'vibe-coding',
-    title: 'Vibe Coding',
-    desc: 'I use AI assisted building to explore, validate, and iterate at speed.',
-    icon: (
-      <svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="#111" strokeWidth="1.2">
-        <line x1="4" y1="10" x2="36" y2="10" />
-        <line x1="4" y1="17" x2="36" y2="17" />
-        <line x1="4" y1="24" x2="36" y2="24" />
-        <line x1="4" y1="31" x2="36" y2="31" />
-      </svg>
-    ),
-  },
-  {
-    id: 'ai-workflows',
-    title: 'AI Workflows',
-    desc: 'I apply the right tools across research, ideation, copy, design, and delivery to amplify output.',
+    id: 'system-architecture',
+    title: 'System Architecture',
+    desc: 'Designing multi-tenant, microservices-based systems with RBAC, REST APIs, and clean architecture.',
     icon: (
       <svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="#111" strokeWidth="1.2">
         <polygon points="20,2 37,11 37,29 20,38 3,29 3,11" />
         <circle cx="20" cy="20" r="5" />
+      </svg>
+    ),
+  },
+  {
+    id: 'database-engineering',
+    title: 'Database Engineering',
+    desc: 'PostgreSQL & MongoDB optimisation, schema design, strategic indexing, and query performance tuning.',
+    icon: (
+      <svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="#111" strokeWidth="1.2">
+        <ellipse cx="20" cy="10" rx="14" ry="5" />
+        <path d="M6 10v10c0 2.8 6.3 5 14 5s14-2.2 14-5V10" />
+        <path d="M6 20v10c0 2.8 6.3 5 14 5s14-2.2 14-5V20" />
       </svg>
     ),
   },
@@ -89,7 +86,7 @@ export default function Expertise() {
       </div>
       <div className="section__body two-col two-col--expertise">
         <div className="col-left col-left--expertise">
-          <p className="big-statement">I blend product thinking, design craft, vibe coding speed, and AI workflows <strong>to ship better work, faster.</strong></p>
+          <p className="big-statement">I blend frontend craft, backend engineering, cloud architecture, and system design <strong>to build production-grade software that scales.</strong></p>
         </div>
         <div className="col-right">
           <div className="card-grid">

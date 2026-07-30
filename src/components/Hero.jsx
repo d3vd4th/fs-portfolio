@@ -116,7 +116,7 @@ export default function Hero() {
 
           <DraggableElement className="draggable-bio" delay={400}>
             <div className="hero__bio" style={{ position: 'static', animation: 'none', opacity: 1 }}>
-              <p>Product leader. 15+ years shipping B2C products as Founder, CPO, and Design lead. I help teams find the sharpest problem, then ship the cleanest solution.</p>
+              <p>Full Stack Developer. 2+ years building scalable distributed systems and high-performance apps. I ship production-critical services with 99%+ uptime.</p>
             </div>
           </DraggableElement>
         </div>

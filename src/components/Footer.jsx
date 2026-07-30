@@ -25,10 +25,10 @@ export default function Footer() {
       {/* Footer body */}
       <div className="footer__body">
         <div className="footer__links">
-          <a href="https://linkedin.com" className="footer__link" target="_blank" rel="noopener noreferrer">
+          <a href="https://linkedin.com/in/devadathan-s" className="footer__link" target="_blank" rel="noopener noreferrer">
             LinkedIn <span className="link-arrow">↗</span>
           </a>
-          <a href="mailto:hello@devadathan.com" className="footer__link">
+          <a href="mailto:devadathans.dev@gmail.com" className="footer__link">
             Contact <span className="link-arrow">↑</span>
           </a>
         </div>
