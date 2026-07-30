@@ -166,13 +166,12 @@ button {
 }
 
 .hero__bio {
-  position: absolute;
-  top: 0;
-  right: -280px;
-  width: 250px;
+  width: 100%;
+  max-width: 280px;
   font-size: 14px;
   color: var(--body-color);
   line-height: 1.6;
+  margin-top: 20px;
   opacity: 0;
   animation: heroFadeIn 0.8s ease 400ms forwards;
 }
@@ -273,10 +272,7 @@ button {
 
 .draggable-bio {
   display: block;
-  position: absolute;
-  top: 0;
-  right: -280px;
-  width: 250px;
+  width: 100%;
 }
 
 /* ═══════════════════════════════════════════════
@@ -732,32 +728,70 @@ button {
     background-size: 80px 100%;
   }
 
+  /* ── Hero mobile ── */
+  .hero {
+    min-height: auto;
+    padding: 80px var(--section-px) 100px;
+    justify-content: flex-start;
+  }
+
   .hero__content {
     flex-direction: column;
+    align-items: center;
     gap: 32px;
   }
 
   .hero__photo-wrap {
-    width: 200px;
-    height: 240px;
+    width: 180px;
+    height: 220px;
+  }
+
+  .hero__name {
+    align-items: center;
   }
 
   .hero__line {
-    font-size: clamp(52px, 14vw, 90px);
+    font-size: clamp(48px, 14vw, 90px);
+  }
+
+  .draggable-bio {
+    position: static;
+    width: 100%;
+    max-width: 100%;
   }
 
   .hero__bio {
     position: static;
     width: 100%;
     max-width: 320px;
-    margin: 24px auto 0;
+    margin: 20px auto 0;
     text-align: center;
+    right: auto;
+    top: auto;
   }
 
   .hero__name-block {
     display: flex;
     flex-direction: column;
     align-items: center;
+  }
+
+  .hero__cta {
+    position: static;
+    transform: none;
+    margin-top: 40px;
+  }
+
+  /* ── Sections mobile ── */
+  .section {
+    padding: 60px var(--section-px);
+  }
+
+  .section__header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+    margin-bottom: 32px;
   }
 
   .two-col,
@@ -797,10 +831,7 @@ button {
     display: none;
   }
 
-  .section {
-    padding: 60px var(--section-px);
-  }
-
+  /* ── Footer mobile ── */
   .footer__body {
     flex-direction: column;
     gap: 40px;
@@ -819,15 +850,42 @@ button {
   .section--chat {
     padding: 60px var(--section-px);
   }
+
+  .chat__heading {
+    font-size: 26px;
+  }
+
+  .chat__subtext {
+    font-size: 14px;
+  }
 }
 
 /* ═══════════════════════════════════════════════
    TABLET (769px – 1024px)
    ═══════════════════════════════════════════════ */
 @media (min-width: 769px) and (max-width: 1024px) {
+  .hero__content {
+    gap: 40px;
+  }
+
+  .hero__photo-wrap {
+    width: 220px;
+    height: 270px;
+  }
+
+  .draggable-bio {
+    position: static;
+    width: 100%;
+    max-width: 100%;
+  }
+
   .hero__bio {
-    right: -200px;
-    width: 200px;
+    position: static;
+    width: 100%;
+    max-width: 300px;
+    margin-top: 20px;
+    right: auto;
+    top: auto;
     font-size: 13px;
   }
 
