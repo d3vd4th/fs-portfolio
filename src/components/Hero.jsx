@@ -106,6 +106,12 @@ export default function Hero() {
   return (
     <section id="hero" className="hero">
       <div className="hero__content">
+        <DraggableElement className="draggable-photo" delay={200}>
+          <div className="hero__photo-wrap">
+            <img src="/profile.png" alt="Devadathan S" className="hero__photo" />
+          </div>
+        </DraggableElement>
+
         <div className="hero__name-block">
           <DraggableElement className="draggable-name" delay={0}>
             <h1 className="hero__name">
